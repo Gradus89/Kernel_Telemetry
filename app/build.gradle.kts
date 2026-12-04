@@ -13,6 +13,6 @@ targetSdk = 34
 versionCode = 1
 versionName = "1.0"
 }
-dependencies {
+}dependencies{
 implementation("androidx.core:core-ktx:1.12.0")
 }
