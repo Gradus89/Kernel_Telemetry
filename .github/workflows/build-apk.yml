@@ -32,7 +32,11 @@ jobs:
         name: app-debug
         path: app/build/outputs/apk/debug/
 
-name: Release APK uses: softprops/action gh release v1 with: files: app/build/outputs/apk/debug/KernelTelemetry-debug.apk
+    - name: Release APK
+      uses: softprops/action-gh-release@v1
+      with:
+        files: app/build/outputs/apk/debug/KernelTelemetry-debug.apk
+
 
 
 
