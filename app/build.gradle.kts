@@ -2,8 +2,12 @@ plugins {
 alias(libs.plugins.android.application)
 }
 android {
+android {
 namespace = "com.syskern.ultra"
-archivesName.set("KernelTelemetry")
+}
+base {
+    archivesName.set("KernelTelemetry")
+}
 compileSdk = 34
 defaultConfig {
 applicationId = "com.syskern.ultra"
